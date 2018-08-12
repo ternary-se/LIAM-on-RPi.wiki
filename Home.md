@@ -23,7 +23,7 @@ I use the Arduino and LH389 stand-alone from the Liam project for the BWF base s
 
 I suck at electronics but I managed to get somewhat proper readings using this connection scheme, the amplifiers and coils are bought from Ardumower.de
 
-Fritzing, image and a recipe could be fund here: http://www.ternary.se/spaghetti/spaghetti-bwf-opto_bom.zip
+Fritzing, image and a recipe could be fund here at Github or at http://www.ternary.se/spaghetti/
 
 I get inconsistent results, sometimes it only works *with* the 220 ohm resistor between the two upper pins on the EL816 and sometimes it only works *without* the resistor. Someone with better understanding is urged to come up with a more reliable solution.
 
