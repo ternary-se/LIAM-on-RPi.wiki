@@ -39,3 +39,11 @@ When you played around with the DC HAT you most likely installed the required so
 If you have the BFW transmitter/base station properly set up and some luck you should be able to run the ./mbCurrentRobotDebugBWF from the examples directory mentioned above.
 
 The values for obstacle detection and inside/outside BWF are hard coded into the script.
+
+# Some utilities
+
+The different hzrek (Herz counter) scripts are somewhat useful for playing with the BWF. The hzrek.2sens shows the values from GPIO24 and GPIO25 in numbers and the hzrek.state.2sens is useful for getting familiar with the "event" of passing the BWF.
+
+All software is enthusiast spaghetti, the electronics are probably crappish but if you want to participate into this project and are reasonable constructive we could have great fun I belive.
+
+Welcome.
