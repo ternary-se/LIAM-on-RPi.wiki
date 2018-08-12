@@ -46,4 +46,4 @@ The different hzrek (Herz counter) scripts are somewhat useful for playing with 
 
 All software is enthusiast spaghetti, the electronics are probably crappish but if you want to participate into this project and are reasonable constructive we could have great fun I belive.
 
-Welcome.
+You are welcome aboard.
