@@ -9,3 +9,4 @@ Electronics specific to this project fork:
 * 2-4 EL816 optocouplers, guide here: http://www.lawicel.se/blog/about/arduino-lektion-13-optoisolerade-ingangar/ buy: https://www.electrokit.com/produkt/el816-dip-4-optokopplare/
 * A bunch of resistors, preferrably 220 and 2200 Ohms
 * DC and stepper motor HAT for the Pi https://www.electrokit.com/produkt/dc-stepper-motor-hat-for-raspberry-pi/
+* A 12-to-5 volts step-down and a micro-USB cable is handy to run the RPi from the 12 volt source. A USB power bank will do the job as well.
