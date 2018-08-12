@@ -11,11 +11,15 @@ Electronics specific to this project fork:
 * DC and stepper motor HAT for the Pi https://www.electrokit.com/produkt/dc-stepper-motor-hat-for-raspberry-pi/
 * A 12-to-5 volts step-down and a micro-USB cable is handy to run the RPi from the 12 volt source. A USB power bank will do the job as well.
 
-Play around with the DC motor HAT and the wheel motors via the tutorials to make sure you get it to work. Do the same for the MCP3008 mentioned above, use a potentiometer resistor and follow the tutorial. You probably get both to work the same evening.
+Play around with the DC motor HAT and the wheel motors via the tutorials to make sure you get it to work. Do the same for the MCP3008 mentioned above, use a potentiometer resistor and follow the tutorial. You probably get both to work the same evening. The MCP3008 is used to add 8 analog inputs to the RPi, only one used currently: the INA169 current sensor
 
 Replace R1 on the INA169 board with the 5 watt power resistor at about 0.39 Ohms. Connect it between the 12 volt power source and the DC motor board. Connect the analog output to a2 on the MCP3008 and run a wheel motor to check if you are able to read the power consumption via a2 at the MCP3008. TODO: connection image.
 
 At this point you are able to run the robot with obstacle detection.
 
-The BWF sensing (Boundary Wire Fence)
-The MCP3008 is used to add 8 analog inputs to the RPi, only one used currently: the INA169 current sensor
+# The BWF sensing (Boundary Wire Fence)
+
+I use the Arduino and LH389 stand-alone from the Liam project for the BWF base station.
+
+I suck at electronics but I managed to get somewhat proper readings using this connection scheme, the amplifiers and coils are bought from Ardumower.de
+
