@@ -29,3 +29,13 @@ I get inconsistent results, sometimes it only works *with* the 220 ohm resistor 
 
 # The Python software
 
+When you played around with the DC HAT you most likely installed the required software, in my case it got located in the ~/Adafruit-Motor-HAT-Python-Library/examples directory. If you not already did it I recommend you to make the bundled RobotTest.py to run your robot first, the mower script is a modified version of this script so by make sure it works before proceeding and you will probably get less problems to make the mower hack to work for you.
+
+* Connect the INA169 to MCP3008 input "a2" (TODO: image showing schematics)
+* Connect the right BWF coil to GPIO24
+* Connect the left BWF coil to GPIO25
+* Connect the GPIO-gnd to the bottom pins of the EL816. One gnd pin is sufficient for both coils
+
+If you have the BFW transmitter/base station properly set up and some luck you should be able to run the ./mbCurrentRobotDebugBWF from the examples directory mentioned above.
+
+The values for obstacle detection and inside/outside BWF are hard coded into the script.
