@@ -13,7 +13,7 @@ Electronics specific to this project fork:
 
 Play around with the DC motor HAT and the wheel motors via the tutorials to make sure you get it to work. Do the same for the MCP3008 mentioned above, use a potentiometer resistor and follow the tutorial. You probably get both to work the same evening. The MCP3008 is used to add 8 analog inputs to the RPi, only one used currently: the INA169 current sensor
 
-Replace R1 on the INA169 board with the 5 watt power resistor at about 0.39 Ohms. Connect it between the 12 volt power source and the DC motor board. Connect the analog output to a2 on the MCP3008 and run a wheel motor to check if you are able to read the power consumption via a2 at the MCP3008. TODO: connection image.
+Replace RS on the INA169 board with the 5 watt power resistor at about 0.39 Ohms. Connect it between the 12 volt power source and the DC motor board. Connect the analog output to a2 on the MCP3008 and run a wheel motor to check if you are able to read the power consumption via a2 at the MCP3008. See files: spaghetti-ina169_bb.png
 
 At this point you are able to run the robot with obstacle detection.
 
@@ -27,14 +27,18 @@ Fritzing, image and a recipe could be fund here at Github or at http://www.terna
 
 I get inconsistent results, sometimes it only works *with* the 220 ohm resistor between the two upper pins on the EL816 and sometimes it only works *without* the resistor. Someone with better understanding is urged to come up with a more reliable solution.
 
+UPDATE: Connect vvc and gnd pins from the same power source as the RPi and connect out and gnd at the screw connectors to gpio-gnd and gpio24 or gpio25, it seems to work and my oscilloscope says the voltage from the amp is about 2 volts.
+As this is an enthusiast project: connec the RPi on your own risk. I'm not an expert.
+
 # The Python software
 
-When you played around with the DC HAT you most likely installed the required software, in my case it got located in the ~/Adafruit-Motor-HAT-Python-Library/examples directory. If you not already did it I recommend you to make the bundled RobotTest.py to run your robot first, the mower script is a modified version of this script so by make sure it works before proceeding and you will probably get less problems to make the mower hack to work for you.
+When you played around with the DC HAT you most likely installed the required software, in my case it got located in the ~/Adafruit-Motor-HAT-Python-Library/examples directory. If you not already did it I recommend you to make the bundled RobotTest.py to run your robot first, the mower script is a modified version of this script so by making sure it works before proceeding you will probably get less problems to make the mower hack to work for you.
 
-* Connect the INA169 to MCP3008 input "a2" (TODO: image showing schematics)
-* Connect the right BWF coil to GPIO24
-* Connect the left BWF coil to GPIO25
-* Connect the GPIO-gnd to the bottom pins of the EL816. One gnd pin is sufficient for both coils
+* Connect the INA169 to MCP3008 input "a2" (See files: spaghetti-ina169_bb.png)
+* Connect the right BWF coil amplifier "out" to GPIO24
+* Connect the left BWF coil amplifier "out" to GPIO25
+* Depreceated: Connect the GPIO-gnd to the bottom pins of the EL816. One gnd pin is sufficient for both coils
+* Connect the amplifier gnd screw connectors to GPIO-gnd
 
 If you have the BFW transmitter/base station properly set up and some luck you should be able to run the ./mbCurrentRobotDebugBWF from the examples directory mentioned above.
 
