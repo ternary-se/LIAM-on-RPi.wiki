@@ -85,15 +85,21 @@ sudo apt-get install build-essential python-dev python-pip python-smbus git
 Then adafruit motor hat
 
 git clone https://github.com/adafruit/Adafruit-Motor-HAT-Python-Library.git
+
 cd Adafruit-Motor-HAT-Python-Library
+
 sudo python setup.py install
+
 cd
 
 And the adafruit mcp3008 library:
 
 git clone https://github.com/adafruit/Adafruit_Python_MCP3008.git
+
 cd Adafruit_Python_MCP3008
+
 sudo python setup.py install
+
 cd 
 
 And the Adafruit GPIO library
