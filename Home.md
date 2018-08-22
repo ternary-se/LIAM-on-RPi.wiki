@@ -29,6 +29,9 @@ Fritzing, image and a recipe could be fund here at Github.
 
 This is the third iteration of the BWF sensing circuit and it seems pretty good enough now and is optocoupled so you don't need to bother wether your RPi is using the same ground plane as the BWF circuit or not.
 
+A photo showing the breadboard for better clarity. I hope.
+![Scmitt BWF picture](https://raw.githubusercontent.com/ternary-se/LIAM-on-RPi/master/schmitt-breadboard.png)
+
 # Obstacle detection
 
 Obstacle detection is done by measuring the power consumtion on the wheel motors via an INA169 breakout board from Adafruit, the resistor RS is replaced by a 0.39 Ohms power resistor, I guess any value close to 0.39 Ohm will do.
