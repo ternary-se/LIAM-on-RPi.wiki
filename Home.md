@@ -29,6 +29,13 @@ Fritzing, image and a recipe could be fund here at Github.
 
 This is the third iteration of the BWF sensing circuit and it seems pretty good enough now and is optocoupled so you don't need to bother wether your RPi is using the same ground plane as the BWF circuit or not.
 
+# Obstacle detection
+
+Obstacle detection is done by measuring the power consumtion on the wheel motors via an INA169 breakout board from Adafruit, the resistor RS is replaced by a 0.39 Ohms power resistor, I guess any value close to 0.39 Ohm will do.
+
+I only made a quick overview of the circuit, hope it is somewhat useful:
+![INA169 in theory](https://raw.githubusercontent.com/ternary-se/LIAM-on-RPi/master/spaghetti-ina169_bb.png)
+
 # The Python software
 
 When you played around with the DC HAT you most likely installed the required software, in my case it got located in the ~/Adafruit-Motor-HAT-Python-Library/examples directory. If you not already did it I recommend you to make the bundled RobotTest.py to run your robot first, the mower script is a modified version of this script so by making sure it works before proceeding you will probably get less problems to make the mower hack to work for you.
