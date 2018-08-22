@@ -23,12 +23,11 @@ I use the Arduino and LH389 stand-alone from the Liam project for the BWF base s
 
 I suck at electronics but I managed to get somewhat proper readings using this connection scheme, the amplifiers and coils are bought from Ardumower.de
 
-Fritzing, image and a recipe could be fund here at Github or at http://www.ternary.se/spaghetti/
+![BWF Schmitt trigger circuit](https://raw.githubusercontent.com/ternary-se/LIAM-on-RPi/master/SchmittTrigger-AMP-opto-2018-08-19_bb.png)
 
-I get inconsistent results, sometimes it only works *with* the 220 ohm resistor between the two upper pins on the EL816 and sometimes it only works *without* the resistor. Someone with better understanding is urged to come up with a more reliable solution.
+Fritzing, image and a recipe could be fund here at Github.
 
-UPDATE: Connect vvc and gnd pins from the same power source as the RPi and connect out and gnd at the screw connectors to gpio-gnd and gpio24 or gpio25, it seems to work and my oscilloscope says the voltage from the amp is about 2 volts.
-As this is an enthusiast project: connec the RPi on your own risk. I'm not an expert.
+This is the third iteration of the BWF sensing circuit and it seems pretty good enough now and is optocoupled so you don't need to bother wether your RPi is using the same ground plane as the BWF circuit or not.
 
 # The Python software
 
