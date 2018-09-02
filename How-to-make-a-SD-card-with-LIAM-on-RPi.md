@@ -1,5 +1,9 @@
 Written by Niels Jalling
 
+Update by Martin 2008-09-02 (congrats on your 49:th birthday, Internet!):
+I'm currently switching to python3 but is not in sync here.
+Please read https://github.com/ternary-se/LIAM-on-RPi/wiki/Memory-lane---python3 to get prepared.
+
 This guide tells how to make a SD-card with Raspbian Stretch Lite.
 The graphical desktop is not installed so only a 4GB SD-card is needed. 
 
